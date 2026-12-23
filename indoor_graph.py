@@ -67,7 +67,7 @@ GRAPH = {'nodes': {'centre': {'x': 700.0, 'y': 60.0, 'type': 'junction', 'label'
            '320': {'x': 964.4, 'y': 491.1, 'type': 'room', 'label': '320'},
            '321': {'x': 1014.7, 'y': 504.6, 'type': 'room', 'label': '321'},
            'R_door_321': {'x': 1024.2, 'y': 468.8, 'type': 'door', 'label': 'Door/junction for 321'},
-           '321b': {'x': 1037.0, 'y': 618.2, 'type': 'room', 'label': '321?'},
+           '321b': {'x': 1037.0, 'y': 618.2, 'type': 'room', 'label': '321B'},
            '322': {'x': 1225.2, 'y': 561.0, 'type': 'room', 'label': '322'},
            '323': {'x': 1314.2, 'y': 692.5, 'type': 'room', 'label': '323'},
            '324': {'x': 1251.4, 'y': 733.7, 'type': 'room', 'label': '324'},
