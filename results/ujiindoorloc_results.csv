@@ -1,0 +1,4 @@
+k,n,mean_m,median_m,p90_m,within_3m_pct,within_5m_pct,within_10m_pct,building,floor,access_points_heard,evaluation_method
+1,40,11.48,8.53,23.07,22.5,30.0,57.5,2,3,178,Official validation dataset
+3,40,11.13,8.19,22.72,17.5,27.5,57.5,2,3,178,Official validation dataset
+5,40,10.74,8.01,22.63,17.5,30.0,57.5,2,3,178,Official validation dataset
