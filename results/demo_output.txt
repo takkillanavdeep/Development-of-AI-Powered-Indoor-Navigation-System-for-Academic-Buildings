@@ -1,0 +1,26 @@
+User at 305 (7.4, 36.7) m, phone B | estimated (8.4, 36.9) m | error 1.0 m
+Snapped to graph node: 305 (305)   [correct]
+Route to 324: 102 m, 40 nodes
+Directions:
+  1. Walk straight for 3 m
+  2. Turn left
+  3. Walk straight for 1 m
+  4. Turn right
+  5. Walk straight for 4 m
+  6. Turn right
+  7. Walk straight for 27 m (pass: Water cooler, Lab, Lift (early corridor))
+  8. Turn left
+  9. Walk straight for 5 m
+  10. Turn right
+  11. Walk straight for 11 m (pass: Stairs (by first diagonal))
+  12. Turn right
+  13. Walk straight for 11 m (pass: Stairs (by first diagonal))
+  14. Turn right
+  15. Walk straight for 5 m
+  16. Turn left
+  17. Walk straight for 31 m (pass: Lab, Water cooler)
+  18. Turn right
+  19. Walk straight for 1 m
+  20. Turn left
+  21. Walk straight for 3 m
+  22. You have arrived at 324

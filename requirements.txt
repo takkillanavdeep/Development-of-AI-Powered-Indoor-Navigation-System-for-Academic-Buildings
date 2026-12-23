@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+scipy        # only used by check_everything.py to cross-check our own step detector
+scikit-learn # only used by check_everything.py to cross-check our own k-NN

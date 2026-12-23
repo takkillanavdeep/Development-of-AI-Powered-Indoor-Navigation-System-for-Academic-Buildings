@@ -1,0 +1,56 @@
+{
+  "scale_m_per_unit": 0.05,
+  "seed": 42,
+  "ap_nodes": [
+    "centre",
+    "R_A3",
+    "L_A3",
+    "R_H1UR",
+    "L_H1UL",
+    "R_H1LL",
+    "L_H1LR",
+    "R_H2R",
+    "L_H2L",
+    "R_B",
+    "L_B"
+  ],
+  "devices": {
+    "A": 0.0,
+    "B": -4.0,
+    "C": 2.5
+  },
+  "drift_db": 4.0,
+  "reference_points": 138,
+  "scans_per_point": 5,
+  "walks": [
+    {
+      "file": "data/walk_305_to_324.csv",
+      "from": "305",
+      "to": "324",
+      "length_m": 101.9,
+      "duration_s": 75.6
+    },
+    {
+      "file": "data/walk_314_to_304.csv",
+      "from": "314",
+      "to": "304",
+      "length_m": 63.6,
+      "duration_s": 47.2
+    },
+    {
+      "file": "data/walk_316_to_320.csv",
+      "from": "316",
+      "to": "320",
+      "length_m": 16.1,
+      "duration_s": 11.7
+    },
+    {
+      "file": "data/walk_309_to_311.csv",
+      "from": "309",
+      "to": "311",
+      "length_m": 11.4,
+      "duration_s": 8.3
+    }
+  ],
+  "note": "ALL DATA IS SIMULATED. AP positions and scale are assumptions."
+}
