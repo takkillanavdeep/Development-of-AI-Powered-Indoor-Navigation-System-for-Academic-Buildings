@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indoor Navigation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="phone">
+        <header>
+            <h2>SmartPath AI</h2>
+            <p>Indoor Navigation System</p>
+        </header>
+
+        <main>
+            <section id="destinationScreen">
+                <h3>Find Your Destination</h3>
+                <p>Select your destination inside the academic building.</p>
+
+                <label for="floor">Select Floor</label>
+                <select id="floor">
+                    <option>Floor 3</option>
+                    <option>Floor 2</option>
+                    <option>Floor 1</option>
+                </select>
+
+                <label for="destination">Choose Destination</label>
+                <select id="destination">
+                    <option value="312">Room 312</option>
+                    <option value="316">Room 316</option>
+                    <option value="320">Room 320</option>
+                    <option value="324">Room 324</option>
+                    <option value="305">Room 305</option>
+                </select>
+
+                <label for="start">Starting Location</label>
+                <select id="start">
+                    <option value="305">Room 305</option>
+                    <option value="314">Room 314</option>
+                    <option value="316">Room 316</option>
+                </select>
+
+                <button onclick="showRoute()">Find Route</button>
+            </section>
+
+            <section id="routeScreen" class="hidden">
+                <h3>Your Route</h3>
+                <p id="routeSummary"></p>
+
+                <div class="route-list">
+                    <p>📍 Starting Location</p>
+                    <p>⬆ Walk straight</p>
+                    <p>↰ Turn left</p>
+                    <p>⬆ Continue along corridor</p>
+                    <p>↱ Turn right</p>
+                    <p>🏁 Destination reached</p>
+                </div>
+
+                <button onclick="goBack()">Back to Search</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Academic Building Navigation</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
