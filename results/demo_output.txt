@@ -1,8 +1,8 @@
-User at 316 (42.1, 14.9) m, phone A | estimated (43.1, 10.9) m | error 4.1 m
+User at 316 (80.0, 28.4) m, phone A | estimated (80.6, 25.6) m | error 2.9 m
 Snapped to graph node: R_door_316 (Door/junction for 316)   [true nearest node is 316]
-Route to 320: 14 m, 6 nodes
+Route to 320: 27 m, 6 nodes
 Directions:
-  1. Walk straight for 12 m
+  1. Walk straight for 23 m
   2. Turn right
-  3. Walk straight for 2 m
+  3. Walk straight for 4 m
   4. You have arrived at 320

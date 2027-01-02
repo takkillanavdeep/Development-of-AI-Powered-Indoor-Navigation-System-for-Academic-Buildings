@@ -1,5 +1,5 @@
 """All settings in one place. Change values here, then re-run the scripts."""
-SCALE = 0.05            # metres per drawing unit. ASSUMED: measure a real corridor and fix this.
+SCALE = 0.095            # metres per drawing unit; satellite-based estimate, physical validation pending.
 SEED = 42
 
 # Wi-Fi access points are ASSUMED to sit at these graph nodes (first 11 = main set, last 4 = extras for experiments).
@@ -20,7 +20,7 @@ DETECTION_LIMIT = -95.0 # weaker than this = not heard
 SPACING = 2.0           # metres between reference points
 SCANS_PER_POINT = 5
 N_TEST = 300
-K = 7                   # neighbours used by k-NN
+K = 9                   # best tested k for the updated simulated dataset
 
 # Walking simulation
 FS = 50                 # sensor samples per second
