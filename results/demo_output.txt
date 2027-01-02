@@ -1,3 +1,56 @@
+﻿Demo 1: Room 305 to Room 324 - Phone B
+User at 305 (14.1, 69.7) m, phone B | estimated (12.2, 71.7) m | error 2.8 m
+Snapped to graph node: 305 (305)   [correct]
+Route to 324: 194 m, 40 nodes
+Directions:
+  1. Walk straight for 6 m
+  2. Turn left
+  3. Walk straight for 3 m
+  4. Turn right
+  5. Walk straight for 8 m
+  6. Turn right
+  7. Walk straight for 51 m (pass: Water cooler, Lab, Lift (early corridor))
+  8. Turn left
+  9. Walk straight for 10 m
+  10. Turn right
+  11. Walk straight for 20 m (pass: Stairs (by first diagonal))
+  12. Turn right
+  13. Walk straight for 20 m (pass: Stairs (by first diagonal))
+  14. Turn right
+  15. Walk straight for 10 m
+  16. Turn left
+  17. Walk straight for 59 m (pass: Lab, Water cooler)
+  18. Turn right
+  19. Walk straight for 3 m
+  20. Turn left
+  21. Walk straight for 6 m
+  22. You have arrived at 324
+
+Demo 2: R_door_lab to Room 312 - Phone C
+User at R_door_lab (103.6, 49.5) m, phone C | estimated (105.2, 50.5) m | error 1.9 m
+Snapped to graph node: R_door_cooler1 (Door/junction for Water cooler)   [true nearest node is R_door_lab]
+Route to 312: 131 m, 25 nodes
+Directions:
+  1. Walk straight for 40 m (pass: Lab)
+  2. Turn right
+  3. Walk straight for 10 m
+  4. Turn left
+  5. Walk straight for 20 m (pass: Stairs (by first diagonal))
+  6. Turn left
+  7. Walk straight for 20 m (pass: Stairs (by first diagonal))
+  8. Turn left
+  9. Walk straight for 10 m
+  10. Turn right
+  11. Walk straight for 17 m (pass: Lift (early corridor))
+  12. Turn right
+  13. Walk straight for 8 m
+  14. Turn left
+  15. Walk straight for 4 m
+  16. Turn right
+  17. Walk straight for 4 m
+  18. You have arrived at 312
+
+Demo 3: Room 316 to Room 320 - Phone A
 User at 316 (80.0, 28.4) m, phone A | estimated (80.6, 25.6) m | error 2.9 m
 Snapped to graph node: R_door_316 (Door/junction for 316)   [true nearest node is 316]
 Route to 320: 27 m, 6 nodes
